@@ -3,212 +3,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fansbase Aulia JKT48</title>
-    <link rel="stylesheet" href="style.css">
+    <title>JKT48 Fan Site</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> <!-- Untuk ikon placeholder -->
 </head>
 <body>
     <header>
-        <h1>Selamat Datang Penggemar Aulia JKT48</h1>
-        <p>Tempat Dimana Awal Mula Aulia Berkembang di JKT48</p> <!-- Perbaikan: "Perkembang" -> "Berkembang" -->
-        <div class="settings" id="settings">
-            <button id="settings-btn">
-                <span class="hamburger"></span>
-                <span class="hamburger"></span>
-                <span class="hamburger"></span>
-            </button>
-            <div class="dropdown" id="dropdown">
-                <ul>
-                    <li><a href="#" id="tagline-aulia">Tagline Aulia</a></li>
-                    <li><a href="#" id="jumlah-show">Show Recap</a></li>
-                    <li><a href="#" id="tentang">Tentang Situs</a></li>
-                </ul>
-            </div>
-        </div>
-    </header>
-    
-    <div class="container">
-        <h2>Tentang Aulia</h2>
-        <img src="https://i.ytimg.com/vi/Pq3e_lhfH1U/maxresdefault.jpg" alt="Foto Aulia JKT48"> 
-        <p>Aulia adalah anggota JKT48 yang luar biasa. Bio singkat: Lahir di Surabaya 12 Juli 2007, bergabung JKT48 sejak 2024. Jiko Shoukai: Serigala Tangguh Dibawah Sinar Purnama, Panggil Aku Aulia.</p> <!-- Perbaikan: Tanggal lahir dan nama panggilan -->
-        
-        <div class="jadwal-section">
-            <h2>Jadwal Show Teater Aulia JKT48</h2>
+        <h1>JKT48 Fan Site</h1>
+        <nav>
             <ul>
-                <li><strong>15 November 2025:</strong> Show "Pajama Drive" - Pukul 14:00 WIB</li>
-                <p><em>Member: Abigail Rachel, Astrella Virgiananda, Aulia Riza, Humaira Ramadhani, Jacqueline Immanuela, Jazzlyn Trisha, Jemima Evodie, Nayla Suji, Nur Intan, Oline Manuel, Ribka Budiman, Shabilqis Naila.</em></p> 
+                <li><a href="#members">Member Cards</a></li>
+                <li><a href="#oshimen">Oshimen Finder</a></li>
+                <li><a href="#chant">Chant & Mix Guide</a></li>
+                <li><a href="#timeline">Timeline Sejarah</a></li>
+                <li><a href="#playlist">Mood Playlist</a></li>
             </ul>
-            <ul> 
-                <li><strong> </strong> </li>
-                <p><em> </em></p> 
-            </ul>
-        </div>
-        <p><em>Jadwal dapat berubah. Cek akun resmi JKT48 untuk update terbaru.</em></p>
-        
-        <h2>Galeri</h2>
-        <p><a href="#" id="toggle-gallery">Lihat foto-foto terbaru di sini.</a></p>
-        <div class="gallery" id="gallery" id="lightbox" class="lightbox">
-            <span calss="next">&gt;</span> 
-            <span class="close">&times;</span>
-            <span calass="prev">&lt;</span>
-            <img id="lightbox-img"src="https://pbs.twimg.com/media/G5TJOkubIAMCVet.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsBaai3OXdgYHU7z-_SjHq2p399EnwEsdboQ&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://pbs.twimg.com/media/G5OjrBZaAAAGsT0.jpg" alt="Gambar penuh " class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhtfITdcADrHyJnnlIfY9u0wVF2TLcFUqYzw&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9iZfVxXKWPxHfRHd-3PHBKU1wpbUFV1YoaA&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250828/snapinsta_2653afb8-8a95-4608-9186-ab8ba0837baa.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTax_TnUWJDuYcdnOuvgCRGP14GKmzhMq7ebw&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/25/12/cb/2512cbf6978c56b04855373961b9348f.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/1200x/21/6b/bb/216bbb69915a43bd8ad891cd6a03dda8.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250523/snapinstato-484375027-17870909133330172-2678386779473043186-n-770cbc2889bb4c14bf5042be7b505d5d-576dd8d4c4190d67fcc195378be6ed9c.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://blogwota.com/wp-content/uploads/2025/06/auwia.jkt48_1742471075_3592430214197858420_70009098171.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0eSG4sbfTypLc7s-KMLsRj7nnQNRzfLaKoQ&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/6e/7a/1f/6e7a1fdb54a63ef1feba82718f7b6593.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1AUWJNCozzasjJ0Rdf8if3d-_-obT3ClZIg&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHqb5eaGO-F-5xqGmA3EPREZWVdsVYGhhszw&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCJZw0WQxtfaz4LjISkucBe01ZHSglJ3Bhuw&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiDZ_CTV3RW0p89KxK3oLLc8l4ZBA9M2XZ_w&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/1200x/c9/bf/76/c9bf76a39f3c15f9c2510c9feb96a889.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/236x/e8/2d/64/e82d64b7300ebd014621206b0833a9c5.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/38/ba/dc/38badce1118869fd55402b671b0cc806.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/82/a4/6d/82a46d5d7f965217f5e21eb4ef14aec1.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTah7hk5tvAkjZnt8dTZdXmLYEZJLAjWsTx7A&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNkrBVT_yC7xFgj7hUxm8UzKFkUB62TMNH1g&s" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/af/87/1f/af871fda6bf25c7207f38f17bc616d9b.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/08/d8/dc/08d8dcdb78ff2e4cfa0e94bd36d0094b.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/16/06/ac/1606ac51b39567b359fda27d80746eb7.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250523/snapinstato-471827327-973059848071980-4979099068878510685-n-770cbc2889bb4c14bf5042be7b505d5d-4fe9137a27fde5c610f71d64c60cb6e8.jpg" alt="Gamabar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250523/snapinstato-475483324-17863555050330172-6120082436322430987-n-770cbc2889bb4c14bf5042be7b505d5d-1b0843ee86154d715cb3dc77b1407ed9.jpg" alt="Gamabar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250523/snapinstato-494747745-17876353770330172-8712973804232010978-n-770cbc2889bb4c14bf5042be7b505d5d-f4a72e5df14c3f62b8f4c2d26e726be1.jpg" alt="Gamabar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250523/snapinstato-492017572-17875820616330172-8102987565982056774-n-770cbc2889bb4c14bf5042be7b505d5d-70efab67ff071861f29b0342bde3bc1d.jpg" alt="Gamabar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4CV0Vl6C-gObAAvt_OOkvpcS0TjHax2v54Q&s" alt="Gmbar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250823/1000087916_ac5a036e-9033-47bc-beb2-54b67042e6be.jpg" alt="Gmbar penuh" class="gallery-img"> 
-            <img id="lightbox-img"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1NGb-4A1TV4Z_ZeeOnu0uJROBuduLpkjFLA&s" alt="Gmbar penuh" class="gallery-img"> 
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250828/gx7jnrrauaa-to3_9c0e220a-febb-4363-878c-b72eadbe6cf0.jpg" alt="Gambar penuh" class="gallery-img"> 
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250828/snapinsta_4145b7c6-c383-4c4d-a576-c5741b16aa09.jpg" alt="Gambar penuh" class="gallery-img"> 
-            <img id="lightbox-img"src="https://image.idntimes.com/post/20250828/gzszvdabqaeq6nn_6ff349b9-8fdd-44e0-9e68-1691b5aa9cd7.jpg" alt="Gambar penuh" class="gallery-img"> 
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/57/1c/aa/571caaf4119d50434796050a334a596c.jpg" alt="Gambar penuh" class="gallery-img">
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/1a/24/39/1a2439bb91e90ccee66540594a678837.jpg" alt="Gambar penuh" class="gallery-img"> 
-            <img id="lightbox-img"src="https://i.pinimg.com/736x/c3/2a/f7/c32af7ce4cbfe30b1c2fd6beac440c6e.jpg" alt="Gambar penuh" class="gallery-img">
-        </div>
-        
-        <h2>Forum Penggemar</h2>
-        <p>Bergabunglah di Twitter Aulavana.</p>
-        <ul>
-            <li><a href="https://x.com/aulavana_id?s=20" target="_blank">Twitter Aulavana</a></li>
-            <li><a href="https://www.instagram.com/aulavana" target="_blank">Instagram Aulavana</a></li>
-            <li><a href="https://www.tiktok.com/@aulavana_id?_r=1&_t=ZS-91OB4g3LG48 " target="_blank">tiktok Aulavana</a></li>
-        </ul>
-        
-        <div class="pesan-section">
-            <h2>Kirim Pesan untuk Aulia</h2>
-            <form id="pesan-form">
-                <input type="text" id="nama-pengirim" placeholder="Nama Pengirim" required>
-                <textarea id="isi-pesan" placeholder="Tulis pesan dukungan untuk Aulia..." rows="4" required></textarea>
-                <button type="submit">Kirim Pesan</button>
-            </form>
-        </div>
-        
-        <div class="pesan-list">
-            <h3>Pesan dari Fans</h3>
-            <ul id="pesan-ul">
-               
-            </ul>
-        </div>
-    </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Member Cards Section -->
+        <section id="members">
+            <h2>Member Cards</h2>
+            <div class="member-grid">
+                <!-- Contoh Member 1: Freya -->
+                <div class="member-card">
+                    <div class="profile-bg" style="background: linear-gradient(45deg, #E10000, #FFD700);">
+                        <img src="https://via.placeholder.com/150x150.png?text=Freya+Profile" alt="Freya Profile" class="profile-img">
+                        <div class="sticker"><i class="fas fa-cat"></i></div> <!-- Ikon kucing sebagai elemen unik -->
+                    </div>
+                    <div class="member-info">
+                        <h3>Nama: Freya Jayawardana<br>Panggilan: Freya</h3>
+                        <p>Warna Lightstick: Merah-Putih</p>
+                        <p>Catchphrase: "Hai, aku Freya! Ayo kita bersenang-senang bersama!"</p>
+                    </div>
+                </div>
+                <!-- Contoh Member 2: Christy -->
+                <div class="member-card">
+                    <div class="profile-bg" style="background: linear-gradient(45deg, #FFD700, #C0C0C0);">
+                        <img src="https://via.placeholder.com/150x150.png?text=Christy+Profile" alt="Christy Profile" class="profile-img">
+                        <div class="sticker"><i class="fas fa-music"></i></div> <!-- Ikon musik sebagai elemen unik -->
+                    </div>
+                    <div class="member-info">
+                        <h3>Nama: Christy<br>Panggilan: Christy</h3>
+                        <p>Warna Lightstick: Kuning</p>
+                        <p>Catchphrase: "Halo, aku Christy! Mari kita ciptakan musik bersama!"</p>
+                    </div>
+                </div>
+                <!-- Tambahkan lebih banyak member sesuai data JKT48 -->
+            </div>
+        </section>
+
+        <!-- Oshimen Finder Section -->
+        <section id="oshimen">
+            <h2>Oshimen Finder</h2>
+            <div id="quiz">
+                <p id="question">Kamu suka member yang gimana?</p>
+                <button onclick="chooseOption('A')">A: Ceria/Enerjik</button>
+                <button onclick="chooseOption('B')">B: Cool/Dewasa</button>
+                <p id="result"></p>
+            </div>
+        </section>
+
+        <!-- Chant & Mix Guide Section -->
+        <section id="chant">
+            <h2>Chant & Mix Guide</h2>
+            <div class="lyrics">
+                <p><span class="normal">Setinggi langit!</span> <span class="chant">(CHOOOOTTO MATTE!)</span></p>
+                <p><span class="normal">Kita akan terbang tinggi bersama.</span> <span class="chant">(JKT48 FOREVER!)</span></p>
+                <!-- Tambahkan lebih banyak lirik -->
+            </div>
+        </section>
+
+        <!-- Timeline Sejarah Section -->
+        <section id="timeline">
+            <h2>Timeline Sejarah JKT48</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="icon">Gen 1</div>
+                    <img src="https://via.placeholder.com/200x150.png?text=JKT48+Debut" alt="JKT48 Debut">
+                    <p>2011: JKT48 didirikan sebagai sister group AKB48.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="icon">Gen 2</div>
+                    <img src="https://via.placeholder.com/200x150.png?text=Theater+Baru" alt="Theater Baru">
+                    <p>2016: Pindah ke Theater baru di fX Sudirman.</p>
+                </div>
+                <!-- Tambahkan lebih banyak item -->
+            </div>
+        </section>
+
+        <!-- Mood Playlist Section -->
+        <section id="playlist">
+            <h2>Mood Playlist</h2>
+            <div class="playlist">
+                <h3>Mood Semangat</h3>
+                <iframe src="https://open.spotify.com/embed/track/4uLU6hMCjMI75M1A2tKUQC" width="300" height="380" frameborder="0" allowtransparency="true" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+                <p>Heavy Rotation - JKT48</p>
+                <!-- Tambahkan lebih banyak embed -->
+            </div>
+            <div class="playlist">
+                <h3>Mood Sedih</h3>
+                <iframe src="https://open.spotify.com/embed/track/1Je1IMUlBXcx1Fz0WE7oPT" width="300" height="380" frameborder="0" allowtransparency="true" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+                <p>So Long - JKT48</p>
+            </div>
+            <!-- Tambahkan kategori lainnya -->
+        </section>
+    </main>
+
     <footer>
-        <p>&copy; Created by ibat.sky | 2025.</p>
-        <ul>
-         <li><a href="https://www.instagram.com/accounts/login/?next=%2Fauwia.jkt48%2F&source=omni_redirect"target="_blank">Instagram Aulia</a></li>
-         <li><a href="https://x.com/Auwia_JKT48?s=20"target="_blank">X(Twitter)Aulia</a></li>
-         <li><a href="https://www.tiktok.com/@jkt48.auwia?_r=1&_t=ZS-91OBCU1PTyE "target="_blank">Tiktok Aulia</a></li>
-        </ul>
+        <p>&copy; 2023 JKT48 Fan Site. Dibuat dengan cinta untuk fans.</p>
     </footer>
-    <script>
-        // Script untuk toggle galeri
-        document.getElementById('toggle-gallery').addEventListener('click', function(e) {
-            e.preventDefault();
-            const gallery = document.getElementById('gallery');
-            gallery.classList.toggle('show');
-        });
 
-        // Script untuk efek klik pada gambar galeri
-        document.querySelectorAll('.gallery-img').forEach(img => {
-            img.addEventListener('click', function() {
-                this.classList.add('clicked');
-                setTimeout(() => {
-                    this.classList.remove('clicked');
-                }, 500);
-            });
-        });
+    <script src="script.js"></script>
 
-        // Script untuk tombol Pengaturan (hamburger) - toggle dropdown
-        document.getElementById('settings-btn').addEventListener('click', function() {
-            const settings = document.getElementById('settings');
-            const dropdown = document.getElementById('dropdown');
-            settings.classList.toggle('active');
-            dropdown.classList.toggle('show');
-        });
-
-        // Script untuk "Show Recap" - perbaikan ID
-        document.getElementById('jumlah-show').addEventListener('click', function(e) {
-            e.preventDefault();
-            alert('Theater Performance Update 🐺\nShow ke-33\n📅 8 November 2025\nSetlist: Pajama Drive\nUnit Song: Kagami no Naka no Jean Da Arc');
-            alert('Theater Performance Update 🐺\nShow ke-34\n📅 15 November 2025\nSetlist: Pajama Drive\nUnit Song: Kagami no Naka no Jean Da Arc');
-        });
-
-        // Script untuk "Tagline Aulia"
-        document.getElementById('tagline-aulia').addEventListener('click', function(e) {
-            e.preventDefault();
-            alert('#Auwmazing #CeritAuwia #Auwyasumi');
-        });
-
-        // Script untuk "Tentang Situs"
-        document.getElementById('tentang').addEventListener('click', function(e) {
-            e.preventDefault();
-            alert('Tentang Situs: Fansbase ini dibuat untuk mendukung Aulia JKT48. Dibuat oleh ibat.sky pada 2025.');
-        });
-
-        // Script untuk form kirim pesan dan tampilkan pesan
-        const pesanUl = document.getElementById('pesan-ul');
-        const pesanForm = document.getElementById('pesan-form');
-
-        // Load pesan dari localStorage saat halaman load
-        function loadPesan() {
-            const pesanList = JSON.parse(localStorage.getItem('pesanAulia')) || [];
-            pesanList.forEach(pesan => {
-                const li = document.createElement('li');
-                li.innerHTML = `<strong>${pesan.nama}:</strong> ${pesan.pesan}`;
-                pesanUl.appendChild(li);
-            });
-        }
-        loadPesan();
-
-        // Kirim pesan dan simpan ke localStorage
-        pesanForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-            const nama = document.getElementById('nama-pengirim').value.trim();
-            const pesan = document.getElementById('isi-pesan').value.trim();
-            
-            if (!nama || !pesan) {
-                alert('Nama dan pesan tidak boleh kosong!');
-                return;
-            }
-            
-            // Tambahkan ke list
-            const li = document.createElement('li');
-            li.innerHTML = `<strong>${nama}:</strong> ${pesan}`;
-            pesanUl.appendChild(li);
-            
-            // Simpan ke localStorage
-            const pesanList = JSON.parse(localStorage.getItem('pesanAulia')) || [];
-            pesanList.push({ nama, pesan });
-            localStorage.setItem('pesanAulia', JSON.stringify(pesanList));
-            
-            alert('Pesan berhasil dikirim dan ditampilkan!');
-            // Reset form
-            document.getElementById('nama-pengirim').value = '';
-            document.getElementById('isi-pesan').value = '';
-        });
-    </script>
+    // script.js
+function chooseOption(option) {
+    const result = document.getElementById('result');
+    if (option === 'A') {
+        result.textContent = 'Member yang cocok: Freya, Christy, dll. (Ceria/Enerjik)';
+    } else if (option === 'B') {
+        result.textContent = 'Member yang cocok: Shani, Zee, dll. (Cool/Dewasa)';
+    }
+    // Sembunyikan pertanyaan setelah memilih
+    document.getElementById('question').style.display = 'none';
+    document.querySelectorAll('#quiz button').forEach(btn => btn.style.display = 'none');
+}
 </body>
 </html>
+
